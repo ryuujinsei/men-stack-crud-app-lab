@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Book</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('../partials/nav.ejs') %>
+  <h1>Edit Book</h1>
+
+  <form action="/books/<%= book._id %>?_method=PUT" method="POST">
+    <label for="name">Book title:</label>
+    <input type="text" id="name" name="name" value="<%= book.name %>" required>
+
+    <label for="image">Cover URL:</label>
+    <input type="url" id="image" name="image" value="<%= book.image %>" required>
+
+    <label for="description">Description:</label>
+    <textarea id="description" name="description"><%= book.description %></textarea>
+
+    <p>Category:</p>
+    <div>
+      <% if (book.category === 'fiction') { %>
+        <input type="radio" id="fiction" name="category" value="fiction" required checked>
+      <% } else { %>
+        <input type="radio" id="fiction" name="category" value="fiction" required>
+      <% } %>
+      <label for="fiction">Fiction</label>
+    </div>
+    <div>
+      <% if (book.category === 'non-fiction') { %>
+        <input type="radio" id="non-fiction" name="category" value="non-fiction" checked>
+      <% } else { %>
+        <input type="radio" id="non-fiction" name="category" value="non-fiction">
+      <% } %>
+      <label for="non-fiction">Non-fiction</label>
+    </div>
+    <div>
+      <% if (book.category === 'comics') { %>
+        <input type="radio" id="comics" name="category" value="comics" checked>
+      <% } else { %>
+        <input type="radio" id="comics" name="category" value="comics">
+      <% } %>
+      <label for="comics">Comics</label>
+    </div>
+
+    <button type="submit">Edit Book</button>
+  </form>
+</body>
+</html>

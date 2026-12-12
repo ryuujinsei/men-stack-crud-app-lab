@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add a Book</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <%- include('../partials/nav.ejs') %>
+  <h1>Add a Book</h1>
+
+  <form action="/books" method="POST">
+    <label for="name">Book title:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="image">Cover URL:</label>
+    <input type="url" id="image" name="image" required>
+
+    <label for="description">Description:</label>
+    <textarea id="description" name="description"></textarea>
+
+    <p>Category:</p>
+    <div>
+      <input type="radio" id="fiction" name="category" value="fiction" required>
+      <label for="fiction">Fiction</label>
+    </div>
+    <div>
+      <input type="radio" id="non-fiction" name="category" value="non-fiction">
+      <label for="non-fiction">Non-fiction</label>
+    </div>
+    <div>
+      <input type="radio" id="comics" name="category" value="comics">
+      <label for="comics">Comics</label>
+    </div>
+
+    <button type="submit">Add Book</button>
+  </form>
+</body>
+</html>

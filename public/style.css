@@ -1,0 +1,104 @@
+body {
+  font-family: Georgia, serif;
+  max-width: 900px;
+  margin: 24px auto;
+  padding: 0 16px;
+  background: rgba(242, 242, 240, 1);
+  color: rgba(20, 20, 20, 1);
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 14px 20px;
+  background: rgba(20, 20, 20, 1);
+  border-radius: 8px;
+}
+
+nav a {
+  color: rgba(242, 242, 240, 1);
+  text-decoration: none;
+}
+
+a {
+  color: rgba(20, 20, 20, 1);
+}
+
+img {
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.hero {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+  max-width: 420px;
+}
+
+input[type="text"], input[type="url"], textarea, button {
+  font: inherit;
+  padding: 10px;
+  background: rgba(255, 255, 255, 1);
+  color: rgba(20, 20, 20, 1);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+}
+
+button {
+  background: rgba(20, 20, 20, 1);
+  color: rgba(242, 242, 240, 1);
+  cursor: pointer;
+}
+
+.book-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.book-card {
+  width: 220px;
+  background: rgba(255, 255, 255, 1);
+  padding: 12px;
+  border-left: 6px solid rgba(20, 20, 20, 1);
+  border-radius: 4px 10px 10px 4px;
+}
+
+.book-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.book-card h2 {
+  font-size: 18px;
+  color: rgba(20, 20, 20, 1);
+}
+
+.book-cover {
+  width: 240px;
+  height: 360px;
+  object-fit: cover;
+  border-left: 8px solid rgba(20, 20, 20, 1);
+  border-radius: 4px 12px 12px 4px;
+  box-shadow: 10px 10px 25px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+}
+
+.delete-button {
+  background: rgba(120, 30, 36, 1);
+  color: rgba(242, 242, 240, 1);
+  border: 1px solid rgba(120, 30, 36, 1);
+}
+
+.book-links {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
